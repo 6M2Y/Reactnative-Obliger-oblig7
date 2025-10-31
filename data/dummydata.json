@@ -1,0 +1,80 @@
+{
+  "locations":[{
+    "id": 1,
+    "location": "Tromso",
+    "img": "tromso",
+    "serviceProvided": [
+      { "name": "Arctic Northern Lights Tours", "priceTier": "premium", "season": "winter", "price": 3300 },
+      { "name": "Sauna & Spa Packages", "priceTier": "standard", "season": "year-round", "price": 1200 },
+      { "name": "Luxury Igloo Suites", "priceTier": "premium", "season": "winter", "price": 4500 },
+      { "name": "24/7 Room Service", "priceTier": "standard", "season": "year-round", "price": 800 },
+      { "name": "Airport Shuttle", "priceTier": "standard", "season": "year-round", "price": 400 },
+      { "name": "Traditional Norwegian Cuisine Restaurant", "priceTier": "standard", "season": "year-round", "price": 1000 }
+    ]
+  },
+  {
+    "id": 2,
+    "location": "Bodo",
+    "img": "bodo",
+    "serviceProvided": [
+      { "name": "Sea Eagle Safari Excursions", "priceTier": "premium", "season": "summer", "price": 2900 },
+      { "name": "Fitness & Wellness Center", "priceTier": "standard", "season": "year-round", "price": 600 },
+      { "name": "Indoor Heated Pool", "priceTier": "standard", "season": "year-round", "price": 700 },
+      { "name": "Conference & Event Halls", "priceTier": "premium", "season": "year-round", "price": 2500 },
+      { "name": "Free High-Speed Wi-Fi", "priceTier": "standard", "season": "year-round", "price": 0 },
+      { "name": "Coastal Seafood Dining Experience", "priceTier": "premium", "season": "year-round", "price": 1500 }
+    ]
+  },
+  {
+    "id": 3,
+    "location": "Jessheim",
+    "img": "jessheim",
+    "serviceProvided": [
+      { "name": "Business Lounge Access", "priceTier": "premium", "season": "year-round", "price": 1600 },
+      { "name": "Express Check-In/Check-Out", "priceTier": "standard", "season": "year-round", "price": 300 },
+      { "name": "Complimentary Breakfast Buffet", "priceTier": "standard", "season": "year-round", "price": 0 },
+      { "name": "In-House Laundry & Dry Cleaning", "priceTier": "standard", "season": "year-round", "price": 400 },
+      { "name": "Local City Shuttle Service", "priceTier": "standard", "season": "year-round", "price": 250 },
+      { "name": "Pet-Friendly Rooms", "priceTier": "standard", "season": "year-round", "price": 500 }
+    ]
+  },
+  {
+    "id": 4,
+    "location": "Trondheim",
+    "img": "trondheim",
+    "serviceProvided": [
+      { "name": "Historic City Tours", "priceTier": "premium", "season": "summer", "price": 2200 },
+      { "name": "Rooftop Bar & Lounge", "priceTier": "premium", "season": "year-round", "price": 1000 },
+      { "name": "Eco-Friendly Room Options", "priceTier": "standard", "season": "year-round", "price": 1300 },
+      { "name": "Family Suites with Play Area", "priceTier": "standard", "season": "year-round", "price": 2000 },
+      { "name": "Live Music Nights", "priceTier": "standard", "season": "year-round", "price": 600 },
+      { "name": "24-Hour Concierge Service", "priceTier": "standard", "season": "year-round", "price": 400 }
+    ]
+  },
+  {
+    "id": 5,
+    "location": "Tromso 2",
+    "img": "tromso2",
+    "serviceProvided": [
+      { "name": "Ice Hotel Experience", "priceTier": "premium", "season": "winter", "price": 4800 },
+      { "name": "Private Northern Lights Viewing Dome", "priceTier": "premium", "season": "winter", "price": 3500 },
+      { "name": "Luxury Spa Treatments", "priceTier": "premium", "season": "year-round", "price": 2000 },
+      { "name": "In-Room Hot Tub Suites", "priceTier": "premium", "season": "year-round", "price": 2700 },
+      { "name": "Complimentary Breakfast in Bed", "priceTier": "standard", "season": "year-round", "price": 0 },
+      { "name": "Personal Travel Planning Assistance", "priceTier": "standard", "season": "year-round", "price": 500 }
+    ]
+  },
+  {
+    "id": 6,
+    "location": "Kristansand",
+    "img": "kristiansand",
+    "serviceProvided": [
+      { "name": "Beachfront Access", "priceTier": "premium", "season": "summer", "price": 3200 },
+      { "name": "Outdoor Pool & Bar", "priceTier": "standard", "season": "summer", "price": 900 },
+      { "name": "Adventure Sports Bookings (Kayaking, Hiking)", "priceTier": "premium", "season": "summer", "price": 2100 },
+      { "name": "Fine Dining Restaurant", "priceTier": "premium", "season": "year-round", "price": 1800 },
+      { "name": "Family Entertainment Nights", "priceTier": "standard", "season": "year-round", "price": 600 },
+      { "name": "Childcare & Babysitting Services", "priceTier": "standard", "season": "year-round", "price": 700 }
+    ]
+  }]
+}

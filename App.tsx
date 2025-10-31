@@ -1,45 +1,57 @@
-/**
- * Sample React Native App
- * https://github.com/facebook/react-native
- *
- * @format
- */
+import { NavigationContainer } from '@react-navigation/native';
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import BookTableScreen from './src/screens/BookTableScreen';
+import LocationScreen from './src/screens/LocationScreen';
+import { MenuProvider } from 'react-native-popup-menu';
+import MainTabs from './src/components/MainTabs'; //renders bottom tabs
+import LocationDetail from './src/screens/LocationDetail';
+import { SettingProvider } from './src/utility/SettingProvider';
 
-import { NewAppScreen } from '@react-native/new-app-screen';
-import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
-import {
-  SafeAreaProvider,
-  useSafeAreaInsets,
-} from 'react-native-safe-area-context';
+const stack = createNativeStackNavigator();
 
-function App() {
-  const isDarkMode = useColorScheme() === 'dark';
-
+export default function App() {
   return (
-    <SafeAreaProvider>
-      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <AppContent />
-    </SafeAreaProvider>
+    <SettingProvider>
+      <MenuProvider>
+        <NavigationContainer>
+          <stack.Navigator
+            initialRouteName="MainTabs"
+            screenOptions={{ headerShown: false }}
+          >
+            <stack.Screen name="MainTabs" component={MainTabs} />
+
+            <stack.Screen
+              name="BookTable"
+              component={BookTableScreen}
+              options={{
+                headerShown: true,
+                title: 'Book a table',
+              }}
+            />
+            <stack.Screen
+              name="LocationScreen"
+              component={LocationScreen}
+              options={{ title: 'Locations' }}
+            />
+            <stack.Screen
+              name="LocationDetail"
+              component={LocationDetail}
+              options={{
+                title: 'Details',
+                headerShown: true,
+              }}
+            />
+            <stack.Screen
+              name="Locations"
+              component={LocationScreen}
+              options={{
+                headerShown: true,
+                title: 'Locations',
+              }}
+            />
+          </stack.Navigator>
+        </NavigationContainer>
+      </MenuProvider>
+    </SettingProvider>
   );
 }
-
-function AppContent() {
-  const safeAreaInsets = useSafeAreaInsets();
-
-  return (
-    <View style={styles.container}>
-      <NewAppScreen
-        templateFileName="App.tsx"
-        safeAreaInsets={safeAreaInsets}
-      />
-    </View>
-  );
-}
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
-});
-
-export default App;
